@@ -53,7 +53,7 @@ controls.enableDamping = true;
 const loader = new STLLoader();
 
 loader.load(
-    'assets/models/large iron machine part.stl',
+    'assets/models/3dbenchy.stl',
 
     function (geometry) {
 
