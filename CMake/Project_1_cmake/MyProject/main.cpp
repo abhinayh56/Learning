@@ -2,6 +2,6 @@
 
 int main()
 {
-    std::cout << "Hello from CMake project" << std::endl;
+    std::cout << "Hello from CMake project 22" << std::endl;
     return 0;
 }
