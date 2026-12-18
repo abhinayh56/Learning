@@ -1,0 +1,1 @@
+register_key_values of all types
