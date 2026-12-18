@@ -6,7 +6,7 @@
 #include <memory>
 
 template <typename T_context>
-class UnitTask
+class UnitTask : public TaskCreatorXML, TaskCreatorJSON, TaskCreatorYAML
 {
 public:
     UnitTask(std::make_shared<T_context> ctxt)
