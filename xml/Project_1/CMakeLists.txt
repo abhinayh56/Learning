@@ -7,6 +7,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 
-add_subdirectory(lib/external/tinyxml2-11.0.0)
+add_subdirectory(lib)
 
 add_subdirectory(src)
